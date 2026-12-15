@@ -1,10 +1,11 @@
 import { useState } from "react";
 import { invoke } from "@tauri-apps/api/core";
+import Editor from "./components/editor/Editor"
 
-function App() {
+function App() { 
   return (
     <main className="container">
-      <h1>Welcome to Tauri + React</h1>
+      <Editor />
     </main>
   );
 }
